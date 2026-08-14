@@ -1,0 +1,13 @@
+# Temporary & Cache Files
+*.tmp
+*.temp
+~$*
+*.log
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI Auto-Save / Backup files
+*.tmp.pbix
