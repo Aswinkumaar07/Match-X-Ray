@@ -1,16 +1,16 @@
-# 🏏 Match X-Ray - IPL Edition
+#  Match X-Ray - IPL Edition
 
 An interactive **Power BI Analytics Dashboard** & **Data Engine** for in-depth analysis of Indian Premier League (IPL) cricket matches and ball-by-ball delivery analytics.
 
 ---
 
-## 📌 Overview
+##  Overview
 
 **Match X-Ray** provides actionable insights and detailed visual analytics for IPL cricket history. From macro-level tournament statistics down to micro-level ball-by-ball metrics, this dashboard breaks down match dynamics, player performances, match phases (Powerplay, Middle Overs, Death Overs), boundary tracking, and toss impact.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ├── Match X-Ray - IPL Edition.pbix   # Power BI Dashboard File
@@ -22,7 +22,7 @@ An interactive **Power BI Analytics Dashboard** & **Data Engine** for in-depth a
 
 ---
 
-## 📊 Data Architecture
+##  Data Architecture
 
 The solution uses a **Star Schema** dimensional model:
 
@@ -39,7 +39,7 @@ The solution uses a **Star Schema** dimensional model:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Prerequisites**:
    - Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
@@ -57,16 +57,16 @@ The solution uses a **Star Schema** dimensional model:
 
 ---
 
-## 💡 Key Features & Metrics
+##  Key Features & Metrics
 
-- 🎯 **Match Summary & X-Ray View**: Instant breakdown of match progression and key turning points.
-- ⚡ **Phase-by-Phase Breakdown**: Performance comparison across Powerplay, Middle, and Death overs.
-- 🏏 **Batter & Bowler Deep Dives**: Strike rates, economy rates, dot ball percentages, and boundary percentages.
-- 🎲 **Toss & Venue Insights**: Visualizing toss decision advantages and venue scoring patterns.
+-  **Match Summary & X-Ray View**: Instant breakdown of match progression and key turning points.
+-  **Phase-by-Phase Breakdown**: Performance comparison across Powerplay, Middle, and Death overs.
+-  **Batter & Bowler Deep Dives**: Strike rates, economy rates, dot ball percentages, and boundary percentages.
+-  **Toss & Venue Insights**: Visualizing toss decision advantages and venue scoring patterns.
 
 ---
 
-## 🛠️ Built With
+##  Built With
 
 - **Power BI Desktop** - Data Visualization & DAX Modeling
 - **Data Engine** - Dimensional Modeling (Star Schema)
